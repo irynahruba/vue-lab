@@ -1,0 +1,25 @@
+Лабораторна робота 4. Створення веб-застосунку з використанням Vue 3, TypeScript та Vue Router
+
+Виконала: [Груба Ірина]
+Група: [12]
+
+1. Кроки, які було виконано:
+   - Створено проект за допомогою npm create vue@latest
+   - Обрано опції: TypeScript, Vue Router, ESLint, Prettier
+   - Встановлено залежності командою npm install
+   - Запущено сервер розробки npm run dev
+   - Створено нову сторінку ContactView.vue
+   - Додано маршрут /contact у router/index.ts
+   - Додано посилання в навігацію App.vue
+   - Створено компонент UserCard.vue з типізованими пропсами
+   - Використано компонент UserCard на сторінці Contact
+
+2. Текст помилки TypeScript (при спробі передати число замість boolean):
+   Type 'number' is not assignable to type 'boolean'.
+   Property 'isActive' expects a boolean value, but received number.
+
+3. Висновки:
+   - TypeScript дозволяє виявляти помилки на етапі розробки, що підвищує надійність коду
+   - Vue Router забезпечує плавну навігацію між сторінками без перезавантаження
+   - Компонентний підхід Vue спрощує повторне використання коду
+   - Сучасний стек Vue 3 + TypeScript забезпечує якісну розробку з гарною підтримкою IDE
